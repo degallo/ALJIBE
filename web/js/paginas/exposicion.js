@@ -5,7 +5,7 @@
 // La demostración carga las páginas reales de la web en marcos ocultos al abrir
 // la exposición. En cada paso, una «cámara» encuadra la parte que importa,
 // las cifras cuentan desde cero y, si toca, se lanza una acción (mover los pesos
-// del ranking de artistas o activar las decisiones una a una).
+// del ranking de artistas) o se dibujan las líneas de un gráfico.
 //
 //   → Espacio Av Pág: siguiente · ← Re Pág: anterior · Inicio/Fin
 //   N: notas · T: cronómetro de 8 minutos · F: pantalla completa
@@ -125,7 +125,6 @@ function cargar(info) {
       const pinto = doc.documentElement.classList.contains('listo') || doc.querySelector(d.planos ? d.planos[0].foco[0] : 'main');
       if ((pinto && doc.fonts.status === 'loaded') || ++intentos > 60) {
         medir();
-        if (d.accion === 'decisiones') prepararDecisiones(doc);
         info.listo = true;
         info.ventana.classList.add('cargada');
         if (diapos[actual] === marco.closest('.diapo')) activarDemo(diapos[actual], true);
@@ -209,13 +208,21 @@ function contarEn(doc, selector) {
   });
 }
 
-// Decisiones: se apagan todas al cargar y se encienden una a una en directo
-function prepararDecisiones(doc) {
-  doc.querySelectorAll('#lista-decisiones [role="switch"][aria-checked="true"]').forEach((b) => b.click());
-}
-function encenderDecisiones(doc) {
-  const apagadas = [...doc.querySelectorAll('#lista-decisiones [role="switch"][aria-checked="false"]')];
-  apagadas.forEach((b, k) => despues(1400 + k * 1100, () => b.click()));
+// Las líneas de un gráfico se dibujan de izquierda a derecha
+function trazarEn(doc, selector) {
+  if (reducirMovimiento()) return;
+  doc.querySelectorAll(selector).forEach((linea, k) => {
+    if (!linea.getTotalLength || linea.getAttribute('fill') && linea.getAttribute('fill') !== 'none') return;
+    // Las discontinuas (referencia y previsión) aparecen después de la línea real
+    if (linea.getAttribute('stroke-dasharray')) {
+      linea.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 900, delay: 1700, easing: 'ease-out', fill: 'backwards' });
+      return;
+    }
+    const largo = linea.getTotalLength();
+    if (!largo) return;
+    linea.animate([{ strokeDasharray: largo + ' ' + largo, strokeDashoffset: largo }, { strokeDasharray: largo + ' ' + largo, strokeDashoffset: 0 }],
+      { duration: 1800, delay: 300 + k * 250, easing: 'cubic-bezier(.45,0,.2,1)', fill: 'backwards' });
+  });
 }
 
 // Programación: el deslizador de un criterio sube poco a poco y el ranking se reordena
@@ -248,10 +255,7 @@ function activarDemo(s, recienCargada = false) {
   }
   planos.forEach((p, k) => despues(k === 0 ? 450 : p.tras || 4000, () => encuadrar(info, p)));
   if (d.contar) despues(500, () => contarEn(doc, d.contar));
-  if (d.accion === 'decisiones') {
-    prepararDecisiones(doc);
-    encenderDecisiones(doc);
-  }
+  if (d.trazar) despues(500, () => trazarEn(doc, d.trazar));
   if (d.accion === 'pesos') moverPeso(doc, 'local', 75);
 }
 

@@ -1,0 +1,285 @@
+{
+  "titulo": "ALJIBE · Granada 2031",
+  "duracionSegundos": 240,
+  "pdf": "descargas/aljibe-presentacion-granada-2031.pdf",
+  "web": "degallo.github.io/ALJIBE",
+  "diapositivas": [
+    {
+      "id": "identidad",
+      "tipo": "portada",
+      "etiqueta": "Identidad del proyecto",
+      "titular": "Convertimos los datos de la cultura en decisiones.",
+      "pregunta": "¿Cuántas decisiones culturales se toman sin conocer al público?",
+      "propuesta": "Consultoría de datos para la cultura de Granada.",
+      "pie": "Equipo 3 · Creación de Empresas · Granada 2031",
+      "nota": "¿Os habéis preguntado alguna vez cuántas decisiones culturales se toman sin conocer realmente al público? Precisamente para resolver este problema nace ALJIBE, una consultoría de datos para la cultura de Granada. Nuestro nombre se inspira en los aljibes del Albaicín, que recogían y distribuían el agua. Nosotros recogemos los datos de la cultura y los transformamos en decisiones."
+    },
+    {
+      "id": "problema",
+      "tipo": "problema",
+      "etiqueta": "Problema u oportunidad",
+      "titular": "Presupuesto limitado. El mismo público.",
+      "cifra": {
+        "valor": 4813,
+        "texto": "empresas culturales en Granada"
+      },
+      "puntos": [
+        {
+          "icono": "euro",
+          "titulo": "Presupuesto limitado",
+          "texto": "Cada euro de una fiesta o una sala tiene que rendir al máximo."
+        },
+        {
+          "icono": "usuarios",
+          "titulo": "El mismo público",
+          "texto": "Los organizadores compiten entre sí por las mismas personas."
+        },
+        {
+          "icono": "calendario",
+          "titulo": "Granada 2031: medir desde ahora",
+          "texto": "Cada capital evalúa sus resultados; para comparar en 2031 hay que medir ya."
+        }
+      ],
+      "fuente": "Fuente: Junta de Andalucía, TECA 2023.",
+      "nota": "Granada cuenta con 4.813 empresas culturales. Los organizadores, desde un ayuntamiento hasta una sala, trabajan con un presupuesto limitado que hay que aprovechar al máximo, y además compiten con otros por el mismo público. Con estudios sobre su propia actividad pueden aprovechar mucho más cada decisión. Y con la candidatura de Granada 2031 importa todavía más: cada capital evalúa sus resultados, y para comparar en 2031 hay que medir bien desde ahora."
+    },
+    {
+      "id": "solucion",
+      "etiqueta": "Solución",
+      "titular": "Analizamos lo que ya tienes y predecimos lo que viene.",
+      "tipo": "solucion",
+      "ofrecemos": {
+        "titulo": "Qué ofrecemos",
+        "texto": "Analizamos los datos que ya existen de tu evento y predecimos las métricas clave, para que decidas con datos:",
+        "incluye": [
+          "Elegir el mejor día",
+          "Elegir el mejor artista",
+          "Prever el gasto",
+          "Prever el impacto cultural"
+        ]
+      },
+      "funciona": {
+        "titulo": "Cómo funciona",
+        "pasos": [
+          {
+            "icono": "descarga",
+            "texto": "Recogemos lo que ya hay: entradas, redes, web, encuestas e históricos"
+          },
+          {
+            "icono": "cuadricula",
+            "texto": "Lo ordenamos y analizamos para ver patrones y tendencias"
+          },
+          {
+            "icono": "pulso",
+            "texto": "Predecimos las métricas que necesitas para decidir"
+          },
+          {
+            "icono": "diana",
+            "texto": "Te entregamos un cuadro de mando y un informe con recomendaciones"
+          }
+        ]
+      },
+      "nota": "¿Qué ofrecemos? Analizamos lo que ya existe, los datos que ya tiene el organizador, y predecimos muchas métricas que le permiten decidir: elegir el mejor día, elegir el mejor artista, prever el gasto, prever el impacto cultural. ¿Cómo funciona? Recogemos lo que ya hay, entradas, redes, web, encuestas e históricos; lo ordenamos y analizamos para ver patrones y tendencias; predecimos las métricas que necesita para decidir, y le entregamos un cuadro de mando y un informe con recomendaciones."
+    },
+    {
+      "id": "valor",
+      "etiqueta": "Propuesta de valor",
+      "tipo": "valor",
+      "titular": "Cada fiesta, con su memoria de resultados: lo que pasó, lo que costó y qué decidir la próxima edición.",
+      "clave": {
+        "etiqueta": "La clave de nuestra propuesta",
+        "titulo": "Los pueblos",
+        "texto": "Nadie les da un único informe que relacione artista, fecha y público real."
+      },
+      "dimensiones": [
+        {
+          "icono": "usuarios",
+          "titulo": "Lo que pasó",
+          "texto": "Cuánta gente vino y su perfil real"
+        },
+        {
+          "icono": "euro",
+          "titulo": "Lo que costó",
+          "texto": "El gasto del evento, para poder justificarlo"
+        },
+        {
+          "icono": "calendario",
+          "titulo": "Qué decidir",
+          "texto": "Artista y fecha de la próxima edición"
+        }
+      ],
+      "pie": "Medimos el evento de hoy para que programes mejor el de mañana.",
+      "nota": "¿Qué nos diferencia? Que ALJIBE llega donde nadie llega: a los pueblos. Nadie atiende a los eventos municipales pequeños de Granada con un informe que una artista, fecha y perfil real de los asistentes, en un entregable cerrado que el ayuntamiento pueda justificar. Cada fiesta recibe su memoria de resultados: lo que pasó, lo que costó y qué decidir en la próxima edición. Medimos el evento de hoy para que programe mejor el de mañana."
+    },
+    {
+      "id": "clientes",
+      "tipo": "clientes",
+      "etiqueta": "Clientes y usuarios objetivo",
+      "titular": "Empezamos por los ayuntamientos y sus fiestas.",
+      "segmentos": [
+        {
+          "icono": "edificio",
+          "nombre": "Ayuntamientos y fiestas municipales",
+          "quien": "Primer caso: la Fiesta del Vino de Alhama",
+          "porque": "Necesitan cifras propias para justificar el gasto.",
+          "principal": true
+        },
+        {
+          "icono": "musica",
+          "nombre": "Salas, festivales y promotoras",
+          "quien": "Programan durante todo el año",
+          "porque": "Conocer a su público y decidir qué programar y cuándo."
+        },
+        {
+          "icono": "apreton",
+          "nombre": "Granada 2031 y marcas patrocinadoras",
+          "quien": "Instituciones y empresas que invierten en cultura",
+          "porque": "Medir el impacto y saber qué retorno obtienen."
+        }
+      ],
+      "validacion": [
+        "Estudio del sector",
+        "Prototipo desarrollado"
+      ],
+      "nota": "Nos dirigimos a tres tipos de clientes, en este orden. Primero, ayuntamientos y fiestas municipales, que necesitan cifras propias para justificar el gasto; empezamos con la Fiesta del Vino. Segundo, salas, festivales y promotoras, que quieren conocer a su público. Y tercero, instituciones de Granada 2031 y marcas patrocinadoras, que quieren medir impacto y retorno. Para comprobarlo, hemos estudiado el sector y desarrollado un prototipo."
+    },
+    {
+      "id": "impacto",
+      "tipo": "impacto",
+      "etiqueta": "Impacto",
+      "titular": "Cifras que sirven a todos.",
+      "impactos": [
+        {
+          "icono": "lugar",
+          "tipo": "Pueblos",
+          "texto": "Justificar con cifras lo que se gasta en sus fiestas."
+        },
+        {
+          "icono": "apreton",
+          "tipo": "Patrocinadores",
+          "texto": "Saber qué obtienen de lo que invierten."
+        },
+        {
+          "icono": "mundo",
+          "tipo": "Granada 2031",
+          "texto": "Medir los públicos desde 2027 para demostrar en 2031 lo conseguido."
+        },
+        {
+          "icono": "usuarios",
+          "tipo": "Empleo",
+          "texto": "Puestos cualificados de datos y análisis en Granada."
+        }
+      ],
+      "nota": "Para los ayuntamientos y los pueblos, poder justificar con cifras el dinero que se gasta en sus fiestas. Para los patrocinadores, saber qué obtienen de lo que invierten. Para Granada 2031, una empresa local que mide los públicos de la cultura desde 2027, para que en 2031 la ciudad pueda demostrar con datos lo que ha conseguido. Y para el empleo, puestos cualificados de datos y análisis en Granada."
+    },
+    {
+      "id": "finanzas",
+      "tipo": "finanzas",
+      "etiqueta": "Enfoque financiero",
+      "titular": "Sin local ni grandes inversiones.",
+      "bloques": [
+        {
+          "icono": "servidor",
+          "titulo": "Principales inversiones",
+          "texto": "Equipos informáticos, licencias de análisis de datos, web, constitución de la empresa y promoción inicial. Sin local ni stock."
+        },
+        {
+          "icono": "deslizadores",
+          "titulo": "Gastos operativos",
+          "texto": "Licencias, web, gestoría y colaboradores externos para cada fiesta."
+        },
+        {
+          "icono": "sube",
+          "titulo": "Ingresos",
+          "cifra": "2.500–3.500 €",
+          "texto": "por cada memoria de una fiesta, más estudios puntuales y suscripciones de seguimiento de 200 €/mes."
+        },
+        {
+          "icono": "euro",
+          "titulo": "Financiación",
+          "texto": "Aportaciones de los socios y posibles ayudas públicas, con una reserva para cubrir 3 meses de gastos.",
+          "destacado": true
+        }
+      ],
+      "fuente": "Importes antes de IVA.",
+      "nota": "En la parte económica, no necesitamos local físico ni grandes inversiones: equipos, licencias, la web, la constitución y una promoción inicial. Los gastos operativos son licencias, web, gestoría y colaboradores externos. Los ingresos vienen de la memoria de cada fiesta, de 2.500 a 3.500 euros, de estudios puntuales y de suscripciones de 200 euros al mes. Lo financiamos con aportaciones de los socios y posibles ayudas públicas, con una reserva para tres meses de gastos."
+    },
+    {
+      "id": "viabilidad",
+      "tipo": "hoja",
+      "etiqueta": "Viabilidad y próximos pasos",
+      "titular": "Del prototipo a la primera fiesta medida.",
+      "hitos": [
+        {
+          "cuando": "Nov–dic 2026",
+          "texto": "Acuerdo del piloto con el Ayuntamiento de Alhama"
+        },
+        {
+          "cuando": "Feb 2027 (por confirmar)",
+          "texto": "Piloto en la Fiesta del Vino, contando la asistencia en los accesos"
+        },
+        {
+          "cuando": "Primer año",
+          "texto": "6 clientes de pago"
+        }
+      ],
+      "porque": [
+        "Herramientas que ya existen",
+        "Costes de inicio reducidos",
+        "Prototipo desarrollado"
+      ],
+      "nota": "ALJIBE es viable porque usa herramientas que ya existen, tiene costes de inicio reducidos y cuenta con un prototipo desarrollado. El siguiente paso es cerrar con el Ayuntamiento de Alhama un primer piloto en la Fiesta del Vino, en febrero de 2027, contando la asistencia en los accesos. Y a partir de ahí, otras fiestas, salas y festivales, hasta seis clientes de pago el primer año."
+    },
+    {
+      "id": "equipo",
+      "tipo": "equipo",
+      "etiqueta": "Equipo",
+      "titular": "Cada área de ALJIBE tiene un responsable.",
+      "cierre": "ALJIBE cambiará cómo decide la cultura de Granada, porque convierte sus datos en decisiones.",
+      "nota": "Somos cinco y cada área de la empresa tiene un responsable. Javier dirige y coordina; Daniel lleva el marketing; Alejandro, la investigación de mercados; Andrés, el análisis de datos, y Cucu, la parte comercial. Y nos quedamos con una idea: ALJIBE cambiará cómo decide la cultura de Granada, porque convierte sus datos en decisiones. Gracias.",
+      "organigrama": {
+        "direccion": {
+          "icono": "diana",
+          "cargo": "Dirección general",
+          "nombre": "Javier Benítez Escobedo",
+          "funcion": "Estrategia, finanzas y coordinación del equipo"
+        },
+        "areas": [
+          {
+            "icono": "presentacion",
+            "cargo": "Responsable de marketing",
+            "nombre": "Daniel Ruiz García",
+            "funcion": "Marca, web y comunicación"
+          },
+          {
+            "icono": "buscar",
+            "cargo": "Responsable de investigación de mercados",
+            "nombre": "Alejandro Manchón Alfonso",
+            "funcion": "Encuestas, estudios de público y validación"
+          },
+          {
+            "icono": "barras",
+            "cargo": "Responsable de análisis de datos",
+            "nombre": "Andrés Afonso González",
+            "funcion": "Previsiones y cuadros de mando"
+          },
+          {
+            "icono": "apreton",
+            "cargo": "Responsable comercial",
+            "nombre": "Cucu Marinela-Adriana",
+            "funcion": "Clientes, pilotos y patrocinadores"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gracias",
+      "tipo": "gracias",
+      "etiqueta": "Gracias",
+      "titular": "¡Muchas gracias!",
+      "subtitulo": "Convertimos los datos de la cultura en decisiones.",
+      "pie": "Equipo 3 · Creación de Empresas · Granada 2031",
+      "nota": "Gracias por vuestra atención. Quedamos a vuestra disposición para cualquier pregunta."
+    }
+  ]
+}

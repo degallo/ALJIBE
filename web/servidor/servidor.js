@@ -22,6 +22,8 @@ const TIPOS = {
   '.svg': 'image/svg+xml',
   '.pdf': 'application/pdf',
   '.png': 'image/png',
+  '.webp': 'image/webp',
+  '.jpg': 'image/jpeg',
   '.ico': 'image/x-icon',
   '.txt': 'text/plain; charset=utf-8'
 };

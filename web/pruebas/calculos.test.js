@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { calcularCaso, comprobarFecha, puntuarArtistas, simularConcierto, conteoA, validarContacto } from '../js/nucleo/calculos.js';
 import { numero, euros, porcentaje, conSigno, fechaLarga } from '../js/nucleo/formato.js';
 
@@ -122,37 +122,27 @@ test('contacto: valida el correo', () => {
   assert.equal(validarContacto({ nombre: 'Ana', email: 'ana@alhama.es', servicio: '<script>' }).valido, false);
 });
 
-test('exposición: cumple las indicaciones de Granada 2031', () => {
+test('exposición: las diapositivas del equipo y 2 minutos de demostración en 8', () => {
   const expo = leer('exposicion');
   const d = expo.diapositivas;
-  assert.ok(d.length <= 10, 'máximo 10 diapositivas');
-  assert.equal(expo.duracionSegundos, 240, '4 minutos');
-  // Los contenidos mínimos de la guía, uno por diapositiva y en su orden, y el agradecimiento final
-  assert.deepEqual(d.map((x) => x.etiqueta), ['Identidad del proyecto', 'Problema u oportunidad', 'Solución', 'Propuesta de valor', 'Clientes y usuarios objetivo', 'Impacto', 'Enfoque financiero', 'Viabilidad y próximos pasos', 'Equipo', 'Gracias']);
-  assert.ok(d.every((x) => x.nota && x.titular), 'cada diapositiva tiene titular y notas');
-  const por = (id) => d.find((x) => x.id === id);
-  // Propuesta de valor sin precio: el precio solo aparece en el enfoque financiero
-  const sinPrecio = d.filter((x) => x.id !== 'finanzas').map((x) => JSON.stringify(x).replace(x.nota, '')).join(' ');
-  assert.doesNotMatch(sinPrecio, /\d\s?€|precio|barat/i, 'sin precio fuera del enfoque financiero');
-  assert.doesNotMatch(JSON.stringify(expo), /mejores decisiones/i);
-  // Propuesta de valor: la memoria de resultados de cada fiesta, con los pueblos como clave
-  const val = por('valor');
-  assert.match(val.titular, /memoria de resultados/);
-  assert.equal(val.clave.titulo, 'Los pueblos');
-  assert.deepEqual(val.dimensiones.map((x) => x.titulo), ['Lo que pasó', 'Lo que costó', 'Qué decidir']);
-  assert.equal(por('clientes').segmentos[0].nombre, 'Ayuntamientos y fiestas municipales', 'empezamos por los ayuntamientos');
-  assert.ok(por('clientes').segmentos.every((x) => x.quien && x.porque));
-  assert.deepEqual(por('impacto').impactos.map((x) => x.tipo), ['Pueblos', 'Patrocinadores', 'Granada 2031', 'Empleo']);
-  assert.doesNotMatch(JSON.stringify(expo), /entrevist|hipótesis/i, 'sin referencias a entrevistas ni hipótesis');
-  assert.match(por('equipo').cierre, /cambiará .+, porque /, 'cierre: «cambiará ___ porque ___»');
-  // Organigrama: una dirección y cada integrante con un cargo, sin repetir
-  const org = por('equipo').organigrama;
-  const personas = [org.direccion, ...org.areas];
-  assert.equal(personas.length, 5);
-  assert.ok(personas.every((x) => x.cargo && x.nombre && x.funcion));
-  assert.equal(new Set(personas.map((x) => x.nombre)).size, 5, 'cada integrante una vez');
-  // Solución: solo responde a qué ofrecemos y cómo funciona
-  const sol = por('solucion');
-  assert.deepEqual(Object.keys(sol).filter((k) => !['id', 'tipo', 'etiqueta', 'titular', 'nota'].includes(k)), ['ofrecemos', 'funciona']);
-  assert.ok(sol.ofrecemos.texto && sol.ofrecemos.incluye.length >= 4 && sol.funciona.pasos.length === 4);
+  assert.equal(expo.duracionSegundos, 480, '8 minutos');
+  const segundos = (lista) => lista.reduce((t, x) => t + x.segundos, 0);
+  assert.ok(segundos(d) <= expo.duracionSegundos, 'el guion cabe en 8 minutos');
+  // Las once diapositivas del equipo, con la 6 sustituida por la demostración
+  const visibles = d.filter((x) => x.tipo !== 'demo');
+  assert.equal(visibles.length, 11);
+  assert.equal(visibles[5].tipo, 'demo-portada');
+  const demo = d.filter((x) => x.tipo.startsWith('demo'));
+  assert.ok(segundos(demo) <= 120, 'la demostración dura como mucho 2 minutos');
+  // Cada imagen existe y tiene su texto para quien no la ve
+  for (const x of d.filter((y) => y.tipo === 'imagen')) {
+    assert.ok(existsSync(new URL('../' + x.imagen, import.meta.url)), x.imagen);
+    assert.ok(x.texto.length > 40, 'texto alternativo de ' + x.id);
+  }
+  // Cada paso de la demostración abre una página real de la web y encuadra algo
+  for (const x of demo) {
+    assert.ok(existsSync(new URL('../' + x.pagina, import.meta.url)), x.pagina);
+    if (x.tipo === 'demo') assert.ok(x.planos.length && x.titular && x.paso);
+  }
+  assert.ok(d.every((x) => x.nota && x.etiqueta && x.segundos > 0), 'cada diapositiva tiene notas y tiempo');
 });

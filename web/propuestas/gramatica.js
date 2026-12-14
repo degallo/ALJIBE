@@ -151,7 +151,7 @@ function impacto(d) {
 
 const MUNICIPIOS = { total: 174, pequenos: 133, fuente: 'recuento sobre el censo de 2024' };
 
-const expo = await datos('exposicion');
+const expo = await datos('exposicion-v1');
 const por = (id) => expo.diapositivas.find((x) => x.id === id);
 const muestra = document.getElementById('muestra');
 muestra.append(portada(por('identidad')), valor(por('valor'), MUNICIPIOS), impacto(por('impacto')));

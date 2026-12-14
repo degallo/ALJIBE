@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Exposición ALJIBE</title>
-<meta name="description" content="La exposición de ALJIBE para Granada 2031: identidad, problema, solución, propuesta de valor, clientes, impacto, enfoque financiero, viabilidad y equipo.">
+<meta name="description" content="La exposición de ALJIBE: problema y propuesta de valor, mercado, demostración en directo del prototipo, ventaja competitiva, crecimiento, equipo, viabilidad y cierre.">
 <link rel="icon" type="image/svg+xml" href="logos/aljibe-mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,10 +12,9 @@
 <link rel="modulepreload" href="js/nucleo/api.js">
 <link rel="modulepreload" href="js/nucleo/dom.js">
 <link rel="modulepreload" href="js/nucleo/iconos.js">
-<link rel="modulepreload" href="js/nucleo/calculos.js">
-<link rel="modulepreload" href="js/nucleo/formato.js">
-<link rel="modulepreload" href="js/paginas/diapositivas.js">
-<link rel="stylesheet" href="css/diapositivas.css">
+<link rel="modulepreload" href="js/paginas/exposicion.js">
+<link rel="preload" as="image" href="exposicion/d01.webp">
+<link rel="stylesheet" href="css/exposicion.css">
 </head>
 <body>
 <a class="saltar" href="#controles">Ir a los controles</a>
@@ -30,13 +29,13 @@
 <span class="mandos__contador" id="contador" aria-hidden="true"></span>
 <button class="mando mando--principal" id="siguiente" type="button" aria-label="Diapositiva siguiente"></button>
 <button class="mando" id="boton-notas" type="button" aria-label="Notas para quien presenta" aria-expanded="false" aria-controls="notas"></button>
-<button class="mando mando--reloj" id="reloj" type="button" aria-label="Cronómetro de 4 minutos" aria-pressed="false"><span id="reloj-texto">4:00</span></button>
+<button class="mando mando--reloj" id="reloj" type="button" aria-label="Cronómetro de 8 minutos" aria-pressed="false"><span id="reloj-texto">8:00</span></button>
 <button class="mando" id="completa" type="button" aria-label="Pantalla completa"></button>
 <a class="mando" id="pdf" download aria-label="Descargar la presentación en PDF"></a>
 </div>
 </nav>
 <p class="solo-lectores" id="anuncio" aria-live="polite"></p>
-<noscript><p class="sin-js">Esta presentación necesita JavaScript. Puedes descargarla en PDF desde descargas/aljibe-presentacion-granada-2031.pdf.</p></noscript>
-<script type="module" src="js/paginas/diapositivas.js"></script>
+<noscript><p class="sin-js">Esta presentación necesita JavaScript. Usa el PDF de emergencia: <a href="descargas/aljibe-exposicion-emergencia.pdf">descargas/aljibe-exposicion-emergencia.pdf</a>.</p></noscript>
+<script type="module" src="js/paginas/exposicion.js"></script>
 </body>
 </html>

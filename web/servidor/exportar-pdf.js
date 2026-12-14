@@ -1,25 +1,73 @@
-// Genera el PDF de la exposición (10 páginas de 1920 × 1080) a partir de
-// presentacion.html, para entregarlo al profesor.
+// PDF de emergencia de la exposición, por si la web no funciona en clase.
+// Junta las diapositivas originales del equipo (docs/exposicion/presentacion-aljibe.pdf)
+// y, en el lugar de la 6, una página por cada paso de la demostración, capturada
+// de la web en directo. De paso guarda esas capturas en exposicion/demo/, que la
+// exposición enseña mientras carga cada página de la web.
+//
 // Uso, con el servidor en marcha (npm start):
 //   node servidor/exportar-pdf.js [url] [salida]
-// Necesita Playwright con Chromium (npx playwright install chromium).
+// Necesita Playwright con Chromium y las utilidades de Poppler (pdfseparate y pdfunite).
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
+import { execFileSync } from 'node:child_process';
+import { mkdtempSync, mkdirSync, readFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 
 const aqui = dirname(fileURLToPath(import.meta.url));
+const web = join(aqui, '..');
 const url = process.argv[2] || 'http://localhost:8080/presentacion.html';
-const salida = process.argv[3] || join(aqui, '..', 'descargas', 'aljibe-presentacion-granada-2031.pdf');
+const salida = process.argv[3] || join(web, 'descargas', 'aljibe-exposicion-emergencia.pdf');
+const original = join(web, '..', 'docs', 'exposicion', 'presentacion-aljibe.pdf');
+const expo = JSON.parse(readFileSync(join(web, 'datos', 'exposicion.json'), 'utf8'));
+const tmp = mkdtempSync(join(tmpdir(), 'aljibe-pdf-'));
+mkdirSync(join(web, 'exposicion', 'demo'), { recursive: true });
 
+// 1. Capturas de la demostración, ya terminada cada animación
 const navegador = await chromium.launch();
-const pagina = await navegador.newPage({ viewport: { width: 1920, height: 1080 } });
-await pagina.goto(url + (url.includes('?') ? '&' : '?') + 'imprimir', { waitUntil: 'networkidle' });
+const ctx = await navegador.newContext({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 2 });
+const pagina = await ctx.newPage();
+await pagina.goto(url, { waitUntil: 'networkidle' });
 await pagina.evaluate(() => document.fonts.ready);
-const diapositivas = await pagina.locator('.diapo').count();
-await pagina.emulateMedia({ media: 'print' });
-await pagina.pdf({ path: salida, width: '1920px', height: '1080px', printBackground: true, preferCSSPageSize: true });
+await pagina.waitForFunction(() => document.querySelectorAll('.navegador__ventana').length > 0
+  && [...document.querySelectorAll('.navegador__ventana')].every((v) => v.classList.contains('cargada')), null, { timeout: 60000 });
+// Los mandos y la barra de progreso no salen en las capturas
+await pagina.addStyleTag({ content: '.mandos, .progreso-diapo { display: none !important; }' });
+
+const capturas = [];
+for (let i = 0; i < expo.diapositivas.length; i++) {
+  const d = expo.diapositivas[i];
+  if (i > 0) await pagina.keyboard.press('ArrowRight');
+  if (!d.tipo.startsWith('demo')) continue;
+  await pagina.waitForTimeout(d.tipo === 'demo' ? 13000 : 2500);
+  const diapo = pagina.locator('.diapo.activa');
+  const jpg = join(tmp, d.id + '.jpg');
+  await diapo.screenshot({ path: jpg, type: 'jpeg', quality: 88 });
+  capturas.push(jpg);
+  await diapo.locator('.navegador__ventana').screenshot({ path: join(tmp, d.id + '.png') });
+  execFileSync('convert', [join(tmp, d.id + '.png'), '-quality', '82', join(web, 'exposicion', 'demo', d.id + '.webp')]);
+  console.log('Captura:', d.id);
+}
+
+// 2. Esas capturas, una por página del mismo tamaño que las diapositivas (1440 × 810 pt)
+const html = '<!doctype html><style>@page{size:1920px 1080px;margin:0}body{margin:0}img{display:block;width:1920px;height:1080px;break-after:page}</style>'
+  + capturas.map((c) => `<img src="data:image/jpeg;base64,${readFileSync(c).toString('base64')}">`).join('');
+const hoja = await ctx.newPage();
+await hoja.setContent(html, { waitUntil: 'load' });
+const demoPdf = join(tmp, 'demo.pdf');
+await hoja.pdf({ path: demoPdf, width: '1920px', height: '1080px', printBackground: true });
 await navegador.close();
-console.log(`PDF con ${diapositivas} diapositivas guardado en ${salida}`);
+
+// 3. Diapositivas 1–5 del equipo, la demostración y diapositivas 7–11
+execFileSync('pdfseparate', [original, join(tmp, 'p-%d.pdf')]);
+const demoPaginas = join(tmp, 'demo-%d.pdf');
+execFileSync('pdfseparate', [demoPdf, demoPaginas]);
+const partes = [1, 2, 3, 4, 5].map((n) => join(tmp, `p-${n}.pdf`))
+  .concat(capturas.map((_, k) => join(tmp, `demo-${k + 1}.pdf`)))
+  .concat([7, 8, 9, 10, 11].map((n) => join(tmp, `p-${n}.pdf`)));
+execFileSync('pdfunite', [...partes, salida]);
+rmSync(tmp, { recursive: true, force: true });
+console.log(`PDF de emergencia con ${partes.length} páginas guardado en ${salida}`);

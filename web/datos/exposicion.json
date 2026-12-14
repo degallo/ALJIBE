@@ -1,285 +1,99 @@
 {
-  "titulo": "ALJIBE · Granada 2031",
-  "duracionSegundos": 240,
-  "pdf": "descargas/aljibe-presentacion-granada-2031.pdf",
-  "web": "degallo.github.io/ALJIBE",
+  "titulo": "ALJIBE · Exposición",
+  "duracionSegundos": 480,
+  "pdf": "descargas/aljibe-exposicion-emergencia.pdf",
+  "origen": "Diapositivas del equipo (docs/exposicion/presentacion-aljibe.pdf). La 6, «Así funciona ALJIBE», se sustituye por la demostración en directo del prototipo.",
   "diapositivas": [
     {
-      "id": "identidad",
-      "tipo": "portada",
-      "etiqueta": "Identidad del proyecto",
-      "titular": "Convertimos los datos de la cultura en decisiones.",
-      "pregunta": "¿Cuántas decisiones culturales se toman sin conocer al público?",
-      "propuesta": "Consultoría de datos para la cultura de Granada.",
-      "pie": "Equipo 3 · Creación de Empresas · Granada 2031",
-      "nota": "¿Os habéis preguntado alguna vez cuántas decisiones culturales se toman sin conocer realmente al público? Precisamente para resolver este problema nace ALJIBE, una consultoría de datos para la cultura de Granada. Nuestro nombre se inspira en los aljibes del Albaicín, que recogían y distribuían el agua. Nosotros recogemos los datos de la cultura y los transformamos en decisiones."
+      "id": "portada", "tipo": "imagen", "imagen": "exposicion/d01.webp", "etiqueta": "ALJIBE", "segundos": 20,
+      "texto": "ALJIBE. Datos que se convierten en decisiones para el sector cultural. Equipo: Alejandro Manchón Alfonso, Andrés Afonso González, Daniel Ruiz García, Cucu-Marianela Adriana y Javier Benítez Escobedo.",
+      "nota": "Saludo y presentación del equipo. Una frase: somos ALJIBE y convertimos los datos de la cultura en decisiones."
     },
     {
-      "id": "problema",
-      "tipo": "problema",
-      "etiqueta": "Problema u oportunidad",
-      "titular": "Presupuesto limitado. El mismo público.",
-      "cifra": {
-        "valor": 4813,
-        "texto": "empresas culturales en Granada"
-      },
-      "puntos": [
-        {
-          "icono": "euro",
-          "titulo": "Presupuesto limitado",
-          "texto": "Cada euro de una fiesta o una sala tiene que rendir al máximo."
-        },
-        {
-          "icono": "usuarios",
-          "titulo": "El mismo público",
-          "texto": "Los organizadores compiten entre sí por las mismas personas."
-        },
-        {
-          "icono": "calendario",
-          "titulo": "Granada 2031: medir desde ahora",
-          "texto": "Cada capital evalúa sus resultados; para comparar en 2031 hay que medir ya."
-        }
-      ],
-      "fuente": "Fuente: Junta de Andalucía, TECA 2023.",
-      "nota": "Granada cuenta con 4.813 empresas culturales. Los organizadores, desde un ayuntamiento hasta una sala, trabajan con un presupuesto limitado que hay que aprovechar al máximo, y además compiten con otros por el mismo público. Con estudios sobre su propia actividad pueden aprovechar mucho más cada decisión. Y con la candidatura de Granada 2031 importa todavía más: cada capital evalúa sus resultados, y para comparar en 2031 hay que medir bien desde ahora."
+      "id": "indice", "tipo": "imagen", "imagen": "exposicion/d02.webp", "etiqueta": "Índice", "segundos": 15,
+      "texto": "Índice: 1. Problema y propuesta de valor. 2. Mercado y modelo de negocio. 3. Demostración del prototipo web. 4. Ventaja competitiva y estrategia de crecimiento. 5. Equipo y viabilidad financiera. 6. Cierre y propuesta a los inversores.",
+      "nota": "Seis bloques en ocho minutos. No leas la lista: di solo que a mitad veréis el prototipo funcionando."
     },
     {
-      "id": "solucion",
-      "etiqueta": "Solución",
-      "titular": "Analizamos lo que ya tienes y predecimos lo que viene.",
-      "tipo": "solucion",
-      "ofrecemos": {
-        "titulo": "Qué ofrecemos",
-        "texto": "Analizamos los datos que ya existen de tu evento y predecimos las métricas clave, para que decidas con datos:",
-        "incluye": [
-          "Elegir el mejor día",
-          "Elegir el mejor artista",
-          "Prever el gasto",
-          "Prever el impacto cultural"
-        ]
-      },
-      "funciona": {
-        "titulo": "Cómo funciona",
-        "pasos": [
-          {
-            "icono": "descarga",
-            "texto": "Recogemos lo que ya hay: entradas, redes, web, encuestas e históricos"
-          },
-          {
-            "icono": "cuadricula",
-            "texto": "Lo ordenamos y analizamos para ver patrones y tendencias"
-          },
-          {
-            "icono": "pulso",
-            "texto": "Predecimos las métricas que necesitas para decidir"
-          },
-          {
-            "icono": "diana",
-            "texto": "Te entregamos un cuadro de mando y un informe con recomendaciones"
-          }
-        ]
-      },
-      "nota": "¿Qué ofrecemos? Analizamos lo que ya existe, los datos que ya tiene el organizador, y predecimos muchas métricas que le permiten decidir: elegir el mejor día, elegir el mejor artista, prever el gasto, prever el impacto cultural. ¿Cómo funciona? Recogemos lo que ya hay, entradas, redes, web, encuestas e históricos; lo ordenamos y analizamos para ver patrones y tendencias; predecimos las métricas que necesita para decidir, y le entregamos un cuadro de mando y un informe con recomendaciones."
+      "id": "problema", "tipo": "imagen", "imagen": "exposicion/d03.webp", "etiqueta": "El problema", "segundos": 45,
+      "texto": "1. El problema. Imagina que organizas un festival para miles de personas. ¿Cuántas personas vendrán de verdad? Tienes que decidir cuándo celebrarlo, cuánto presupuesto destinar, qué recursos necesitas y cómo justificar la inversión. Y hacerlo sin saber cuántas personas asistirán. Entradas, redes sociales, encuestas y registros de asistencia generan datos sin parar, pero a muchas organizaciones les faltan recursos para convertirlos en decisiones.",
+      "nota": "Haz la pregunta al público: ¿cuántas personas vendrán de verdad? Las cuatro decisiones se toman a ciegas aunque los datos existen."
     },
     {
-      "id": "valor",
-      "etiqueta": "Propuesta de valor",
-      "tipo": "valor",
-      "titular": "Cada fiesta, con su memoria de resultados: lo que pasó, lo que costó y qué decidir la próxima edición.",
-      "clave": {
-        "etiqueta": "La clave de nuestra propuesta",
-        "titulo": "Los pueblos",
-        "texto": "Nadie les da un único informe que relacione artista, fecha y público real."
-      },
-      "dimensiones": [
-        {
-          "icono": "usuarios",
-          "titulo": "Lo que pasó",
-          "texto": "Cuánta gente vino y su perfil real"
-        },
-        {
-          "icono": "euro",
-          "titulo": "Lo que costó",
-          "texto": "El gasto del evento, para poder justificarlo"
-        },
-        {
-          "icono": "calendario",
-          "titulo": "Qué decidir",
-          "texto": "Artista y fecha de la próxima edición"
-        }
-      ],
-      "pie": "Medimos el evento de hoy para que programes mejor el de mañana.",
-      "nota": "¿Qué nos diferencia? Que ALJIBE llega donde nadie llega: a los pueblos. Nadie atiende a los eventos municipales pequeños de Granada con un informe que una artista, fecha y perfil real de los asistentes, en un entregable cerrado que el ayuntamiento pueda justificar. Cada fiesta recibe su memoria de resultados: lo que pasó, lo que costó y qué decidir en la próxima edición. Medimos el evento de hoy para que programe mejor el de mañana."
+      "id": "propuesta", "tipo": "imagen", "imagen": "exposicion/d04.webp", "etiqueta": "La propuesta de valor", "segundos": 45,
+      "texto": "1. La propuesta de valor. Por eso nace ALJIBE: consultoría de análisis de datos, Business Intelligence e investigación de mercados aplicada al sector cultural. Recogemos la información que el sector genera cada día, transformamos esos datos en conocimiento útil y convertimos el conocimiento en decisiones. Los aljibes del Albaicín recogían, almacenaban y distribuían el agua justo cuando hacía falta. Nosotros hacemos lo mismo con los datos.",
+      "nota": "Recogemos, transformamos, convertimos. Cierra con la metáfora de los aljibes del Albaicín."
     },
     {
-      "id": "clientes",
-      "tipo": "clientes",
-      "etiqueta": "Clientes y usuarios objetivo",
-      "titular": "Empezamos por los ayuntamientos y sus fiestas.",
-      "segmentos": [
-        {
-          "icono": "edificio",
-          "nombre": "Ayuntamientos y fiestas municipales",
-          "quien": "Primer caso: la Fiesta del Vino de Alhama",
-          "porque": "Necesitan cifras propias para justificar el gasto.",
-          "principal": true
-        },
-        {
-          "icono": "musica",
-          "nombre": "Salas, festivales y promotoras",
-          "quien": "Programan durante todo el año",
-          "porque": "Conocer a su público y decidir qué programar y cuándo."
-        },
-        {
-          "icono": "apreton",
-          "nombre": "Granada 2031 y marcas patrocinadoras",
-          "quien": "Instituciones y empresas que invierten en cultura",
-          "porque": "Medir el impacto y saber qué retorno obtienen."
-        }
-      ],
-      "validacion": [
-        "Estudio del sector",
-        "Prototipo desarrollado"
-      ],
-      "nota": "Nos dirigimos a tres tipos de clientes, en este orden. Primero, ayuntamientos y fiestas municipales, que necesitan cifras propias para justificar el gasto; empezamos con la Fiesta del Vino. Segundo, salas, festivales y promotoras, que quieren conocer a su público. Y tercero, instituciones de Granada 2031 y marcas patrocinadoras, que quieren medir impacto y retorno. Para comprobarlo, hemos estudiado el sector y desarrollado un prototipo."
+      "id": "mercado", "tipo": "imagen", "imagen": "exposicion/d05.webp", "etiqueta": "Mercado", "segundos": 40,
+      "texto": "2. Mercado. Una oportunidad de mercado: 174 municipios por descubrir. Mercado inicial: Granada y provincia. Mercado potencial municipal: 174 municipios. Sector público: ayuntamientos e instituciones. Sector privado: festivales, salas y promotoras. Oportunidad estratégica: Granada 2031, Capital Europea de la Cultura.",
+      "nota": "174 municipios en la provincia. Clientes públicos y privados. Granada 2031 como oportunidad. Da paso a la demostración."
     },
     {
-      "id": "impacto",
-      "tipo": "impacto",
-      "etiqueta": "Impacto",
-      "titular": "Cifras que sirven a todos.",
-      "impactos": [
-        {
-          "icono": "lugar",
-          "tipo": "Pueblos",
-          "texto": "Justificar con cifras lo que se gasta en sus fiestas."
-        },
-        {
-          "icono": "apreton",
-          "tipo": "Patrocinadores",
-          "texto": "Saber qué obtienen de lo que invierten."
-        },
-        {
-          "icono": "mundo",
-          "tipo": "Granada 2031",
-          "texto": "Medir los públicos desde 2027 para demostrar en 2031 lo conseguido."
-        },
-        {
-          "icono": "usuarios",
-          "tipo": "Empleo",
-          "texto": "Puestos cualificados de datos y análisis en Granada."
-        }
-      ],
-      "nota": "Para los ayuntamientos y los pueblos, poder justificar con cifras el dinero que se gasta en sus fiestas. Para los patrocinadores, saber qué obtienen de lo que invierten. Para Granada 2031, una empresa local que mide los públicos de la cultura desde 2027, para que en 2031 la ciudad pueda demostrar con datos lo que ha conseguido. Y para el empleo, puestos cualificados de datos y análisis en Granada."
+      "id": "demo", "tipo": "demo-portada", "pagina": "index.html", "etiqueta": "Así funciona ALJIBE", "segundos": 6,
+      "seccion": "3. Demostración del prototipo web", "titular": "Así funciona ALJIBE",
+      "texto": "3. Demostración del prototipo web. Así funciona ALJIBE: la web del prototipo en directo.",
+      "nota": "«Esto no es un vídeo: es la web real.» Os enseñamos un caso, la Fiesta del Vino de Alhama de Granada, en cuatro momentos. Pulsa → para empezar."
     },
     {
-      "id": "finanzas",
-      "tipo": "finanzas",
-      "etiqueta": "Enfoque financiero",
-      "titular": "Sin local ni grandes inversiones.",
-      "bloques": [
-        {
-          "icono": "servidor",
-          "titulo": "Principales inversiones",
-          "texto": "Equipos informáticos, licencias de análisis de datos, web, constitución de la empresa y promoción inicial. Sin local ni stock."
-        },
-        {
-          "icono": "deslizadores",
-          "titulo": "Gastos operativos",
-          "texto": "Licencias, web, gestoría y colaboradores externos para cada fiesta."
-        },
-        {
-          "icono": "sube",
-          "titulo": "Ingresos",
-          "cifra": "2.500–3.500 €",
-          "texto": "por cada memoria de una fiesta, más estudios puntuales y suscripciones de seguimiento de 200 €/mes."
-        },
-        {
-          "icono": "euro",
-          "titulo": "Financiación",
-          "texto": "Aportaciones de los socios y posibles ayudas públicas, con una reserva para cubrir 3 meses de gastos.",
-          "destacado": true
-        }
-      ],
-      "fuente": "Importes antes de IVA.",
-      "nota": "En la parte económica, no necesitamos local físico ni grandes inversiones: equipos, licencias, la web, la constitución y una promoción inicial. Los gastos operativos son licencias, web, gestoría y colaboradores externos. Los ingresos vienen de la memoria de cada fiesta, de 2.500 a 3.500 euros, de estudios puntuales y de suscripciones de 200 euros al mes. Lo financiamos con aportaciones de los socios y posibles ayudas públicas, con una reserva para tres meses de gastos."
+      "id": "demo-pasado", "tipo": "demo", "pagina": "entregables/memoria.html", "etiqueta": "Recogemos: lo que pasó", "segundos": 22,
+      "paso": "Recogemos", "titular": "6.900 personas y 117.000 € en el pueblo",
+      "planos": [{ "foco": ["#titulo", "#resultados"] }],
+      "contar": "#resultados",
+      "nota": "Primero recogemos. Tras la fiesta de 2026 entregamos al ayuntamiento la memoria de resultados: 6.900 personas contadas en los accesos, 117.000 € gastados en los comercios del pueblo y un 7 % menos que en 2025, porque se aplazó."
     },
     {
-      "id": "viabilidad",
-      "tipo": "hoja",
-      "etiqueta": "Viabilidad y próximos pasos",
-      "titular": "Del prototipo a la primera fiesta medida.",
-      "hitos": [
-        {
-          "cuando": "Nov–dic 2026",
-          "texto": "Acuerdo del piloto con el Ayuntamiento de Alhama"
-        },
-        {
-          "cuando": "Feb 2027 (por confirmar)",
-          "texto": "Piloto en la Fiesta del Vino, contando la asistencia en los accesos"
-        },
-        {
-          "cuando": "Primer año",
-          "texto": "6 clientes de pago"
-        }
-      ],
-      "porque": [
-        "Herramientas que ya existen",
-        "Costes de inicio reducidos",
-        "Prototipo desarrollado"
-      ],
-      "nota": "ALJIBE es viable porque usa herramientas que ya existen, tiene costes de inicio reducidos y cuenta con un prototipo desarrollado. El siguiente paso es cerrar con el Ayuntamiento de Alhama un primer piloto en la Fiesta del Vino, en febrero de 2027, contando la asistencia en los accesos. Y a partir de ahí, otras fiestas, salas y festivales, hasta seis clientes de pago el primer año."
+      "id": "demo-prevision", "tipo": "demo", "pagina": "fiesta-del-vino.html", "etiqueta": "Transformamos: lo que viene", "segundos": 26,
+      "paso": "Transformamos", "titular": "Previsión 2027: 7.600 personas el 20 de febrero",
+      "planos": [{ "foco": ["#titulo", "#rango"] }, { "foco": ["#fechas", "#lista-fechas"], "tras": 7000 }],
+      "contar": "#prevision-central, #vasos, #lista-fechas",
+      "nota": "Con trece ediciones de histórico predecimos la siguiente: 7.600 personas, entre 6.900 y 8.300. Y comparamos cuatro fechas: el 20 de febrero gana; el 27 cae en puente y el 6 coincide con carnaval."
     },
     {
-      "id": "equipo",
-      "tipo": "equipo",
-      "etiqueta": "Equipo",
-      "titular": "Cada área de ALJIBE tiene un responsable.",
-      "cierre": "ALJIBE cambiará cómo decide la cultura de Granada, porque convierte sus datos en decisiones.",
-      "nota": "Somos cinco y cada área de la empresa tiene un responsable. Javier dirige y coordina; Daniel lleva el marketing; Alejandro, la investigación de mercados; Andrés, el análisis de datos, y Cucu, la parte comercial. Y nos quedamos con una idea: ALJIBE cambiará cómo decide la cultura de Granada, porque convierte sus datos en decisiones. Gracias.",
-      "organigrama": {
-        "direccion": {
-          "icono": "diana",
-          "cargo": "Dirección general",
-          "nombre": "Javier Benítez Escobedo",
-          "funcion": "Estrategia, finanzas y coordinación del equipo"
-        },
-        "areas": [
-          {
-            "icono": "presentacion",
-            "cargo": "Responsable de marketing",
-            "nombre": "Daniel Ruiz García",
-            "funcion": "Marca, web y comunicación"
-          },
-          {
-            "icono": "buscar",
-            "cargo": "Responsable de investigación de mercados",
-            "nombre": "Alejandro Manchón Alfonso",
-            "funcion": "Encuestas, estudios de público y validación"
-          },
-          {
-            "icono": "barras",
-            "cargo": "Responsable de análisis de datos",
-            "nombre": "Andrés Afonso González",
-            "funcion": "Previsiones y cuadros de mando"
-          },
-          {
-            "icono": "apreton",
-            "cargo": "Responsable comercial",
-            "nombre": "Cucu Marinela-Adriana",
-            "funcion": "Clientes, pilotos y patrocinadores"
-          }
-        ]
-      }
+      "id": "demo-decisiones", "tipo": "demo", "pagina": "decisiones.html", "etiqueta": "Convertimos: qué decidir", "segundos": 26,
+      "paso": "Convertimos", "titular": "Cinco decisiones: de 7.100 a 8.200 asistentes",
+      "planos": [{ "foco": ["#resultado", "#kpis"] }],
+      "accion": "decisiones",
+      "nota": "Y lo convertimos en decisiones. Cada interruptor es una medida: la fecha, la campaña, los vasos, el autobús y la ruta de tapas. Al activarlas, todo se recalcula: de 7.100 a 8.200 asistentes, con 3.000 € de inversión y 13,4 € de retorno por cada euro."
     },
     {
-      "id": "gracias",
-      "tipo": "gracias",
-      "etiqueta": "Gracias",
-      "titular": "¡Muchas gracias!",
-      "subtitulo": "Convertimos los datos de la cultura en decisiones.",
-      "pie": "Equipo 3 · Creación de Empresas · Granada 2031",
-      "nota": "Gracias por vuestra atención. Quedamos a vuestra disposición para cualquier pregunta."
+      "id": "demo-directo", "tipo": "demo", "pagina": "entregables/conteo.html", "etiqueta": "El día de la fiesta, en directo", "segundos": 22,
+      "paso": "En directo", "titular": "El día de la fiesta, minuto a minuto",
+      "planos": [{ "foco": ["#reproducir", "#contadores", "#grafico-horas"] }],
+      "accion": "reproducir",
+      "nota": "El día de la fiesta el ayuntamiento lo sigue en directo: entradas por hora, personas dentro, vasos que quedan y de dónde viene el público. Aquí reproducimos el día entero en diez segundos."
+    },
+    {
+      "id": "demo-sala", "tipo": "demo", "pagina": "entregables/sala.html", "etiqueta": "Suscripción para salas", "segundos": 18,
+      "paso": "Suscripción", "titular": "Salas y teatros: un cuadro de mando que avisa solo",
+      "planos": [{ "foco": ["#kpis-sala", "#grafico-ocupacion", "#alertas-sala"] }],
+      "contar": "#kpis-sala",
+      "nota": "Y no solo fiestas: las salas y los teatros se suscriben a un cuadro de mando que se actualiza solo y avisa de los conciertos que venden lento. Todo esto ya funciona en la web. Volvemos a la presentación."
+    },
+    {
+      "id": "ventaja", "tipo": "imagen", "imagen": "exposicion/d07.webp", "etiqueta": "Ventaja competitiva", "segundos": 35,
+      "texto": "4. Ventaja competitiva. ¿Por qué ALJIBE? Especialización en el sector cultural. Conocimiento del territorio. Accesibilidad tecnológica y económica. Asesoramiento personalizado. Orientación a la toma de decisiones. No entregamos únicamente datos. Entregamos soluciones.",
+      "nota": "Cinco razones en una frase cada una. Remata con: no entregamos únicamente datos, entregamos soluciones."
+    },
+    {
+      "id": "crecimiento", "tipo": "imagen", "imagen": "exposicion/d08.webp", "etiqueta": "Estrategia de crecimiento", "segundos": 40,
+      "texto": "4. Estrategia de crecimiento. Fase 1, validación: captación de 3 a 5 clientes y proyectos piloto, en Granada. Fase 2, consolidación: ingresos recurrentes y automatización, en Granada y provincia. Fase 3, expansión: nuevos territorios y escalabilidad, expansión geográfica. Canales de captación: venta directa, LinkedIn, networking y relaciones institucionales. Consolidar un modelo rentable en Granada y replicarlo en otros territorios.",
+      "nota": "Tres fases: validar con 3 a 5 clientes en Granada, consolidar en la provincia y después crecer a otros territorios."
+    },
+    {
+      "id": "equipo", "tipo": "imagen", "imagen": "exposicion/d09.webp", "etiqueta": "Equipo", "segundos": 30,
+      "texto": "5. Equipo. El equipo detrás de ALJIBE: Javier Benítez Escobedo, Dirección General. Daniel Ruiz García, Responsable de Marketing. Alejandro Manchón Alfonso, Responsable de Investigación de Mercados. Andrés Afonso González, Responsable de Análisis de Datos. Cucu Marinela-Adriana, Responsable Comercial. Sociedad Limitada, cinco socios, 20 % por socio.",
+      "nota": "Cinco socios, un área cada uno. Sociedad limitada al 20 % por socio."
+    },
+    {
+      "id": "viabilidad", "tipo": "imagen", "imagen": "exposicion/d10.webp", "etiqueta": "Viabilidad económico-financiera", "segundos": 45,
+      "texto": "5. Viabilidad económico-financiera. Inversión inicial: 16.000 €. Recursos propios: 12.000 €. Financiación externa: 4.000 €. Punto de equilibrio: 6.800 €. Previsión de crecimiento de la facturación y del beneficio estimado de 2027 a 2029. Financiación: propia 75 %, externa 25 %. +176,5 % de crecimiento previsto de las ventas. Prioridad: generar ingresos, consolidar clientes y construir una estructura sostenible.",
+      "nota": "16.000 € de inversión, tres cuartas partes con recursos propios. Punto de equilibrio en 6.800 €. Ventas: +176,5 %."
+    },
+    {
+      "id": "cierre", "tipo": "imagen", "imagen": "exposicion/d11.webp", "etiqueta": "Cierre", "segundos": 20,
+      "texto": "6. Cierre y propuesta a los inversores. ALJIBE. El futuro de la cultura se decide con datos. Buscamos financiación para impulsar el desarrollo tecnológico, conocimiento y experiencia empresarial, y alianzas estratégicas.",
+      "nota": "Lo que pedimos: financiación, experiencia y alianzas. Termina con el lema y da las gracias."
     }
   ]
 }

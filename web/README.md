@@ -31,16 +31,16 @@ La web está en **https://degallo.github.io/ALJIBE/**. El flujo `.github/workflo
 - **Modo proyector:** al presentar, la web se amplía según el ancho de la pantalla (1,2 veces en un proyector Full HD; en portátiles de 1.366 px no se amplía) y oculta la barra lateral, las pestañas y el pie, para que se lea desde el fondo del aula. Al salir vuelve a su tamaño. El ajuste con − / + se recuerda en ese equipo.
 - El guion completo está en `docs/guion-presentacion.md` y los pasos en `datos/presentacion.json`.
 
-## Exposición Granada 2031
+## Exposición
 
-`presentacion.html` (botón **Exposición** en Inicio y en la barra lateral) es la exposición de 4 minutos de la asignatura. Tiene una diapositiva por cada contenido mínimo de las indicaciones, en su orden y sin nada más: identidad del proyecto, problema u oportunidad, solución, propuesta de valor, clientes y usuarios objetivo, impacto (con Granada 2031), enfoque financiero, viabilidad y próximos pasos, y equipo (organigrama con el cargo de cada integrante y el cierre «ALJIBE cambiará … porque …»), más una diapositiva final de agradecimiento.
+`presentacion.html` (botón **Exposición** en Inicio y en la barra lateral) es la exposición de 8 minutos: las once diapositivas del equipo (`docs/exposicion/presentacion-aljibe.pdf`, en `exposicion/` como imágenes) y, en el lugar de la 6, **una demostración en directo del prototipo de 2 minutos**. Todo pasa en la misma página, así que no se sale de la pantalla completa.
 
-- **→**, **Espacio**, **Av Pág** o clic avanzan; **←**, **Re Pág** o clic en el tercio izquierdo retroceden; **1–9** y **0** saltan a una diapositiva; en móvil se desliza.
-- **N** abre las notas de cada diapositiva (unos 25 segundos de discurso); **T** pone en marcha la cuenta atrás de 4:00, que se vuelve naranja y suma con «+» si os pasáis; **F** pantalla completa.
-- **Movimiento:** cada diapositiva entra deslizándose y enfocándose desde el lado hacia el que se avanza; el titular sube palabra a palabra, las tarjetas aparecen en cadena, las cifras cuentan desde cero, las marcas se dibujan y la línea de tiempo se traza. Con «reducir movimiento» activado en el sistema, todo aparece quieto.
-- Cada diapositiva se maqueta a 1920 × 1080 y se escala a la pantalla, así que se ve igual en el proyector, en un portátil y en el PDF.
-- Textos en `datos/exposicion.json`, según el guion v2 y la propuesta de valor del 16 de noviembre: el producto principal es la **memoria de resultados de una fiesta municipal** (asistencia contada en los accesos, gasto en el pueblo y comparación con la edición anterior) y la previsión pasa a siguiente fase. El precio solo aparece en el enfoque financiero, como hipótesis a validar; una prueba lo comprueba. Las cifras del prototipo salen de `datos/impacto.json` y `datos/fiesta-2027.json`, y en las diapositivas se marcan como datos simulados de ejemplo.
-- **PDF para el profesor:** `descargas/aljibe-presentacion-granada-2031.pdf` (también desde el botón de descarga). Si cambiáis el JSON, regeneradlo con el servidor en marcha: `npm run pdf` (necesita Playwright con Chromium).
+- **La demostración:** la diapositiva 6 enseña la web real dentro del navegador de vuestro diseño. Con → se recorren cinco pasos sobre la Fiesta del Vino de Alhama: *Recogemos* (memoria de 2026), *Transformamos* (previsión 2027), *Convertimos* (las decisiones se activan solas y el resultado sube de 7.100 a 8.200), *En directo* (el día de la fiesta se reproduce en diez segundos) y *Suscripción* (cuadro de mando de una sala). En cada paso una cámara se acerca a lo que importa y las cifras cuentan desde cero.
+- Las páginas de la demostración se cargan en segundo plano al abrir la exposición. Mientras cargan se ve una captura (`exposicion/demo/`), así que nunca queda un hueco vacío.
+- **→**, **Espacio**, **Av Pág** o clic avanzan (sirve un mando de presentación); **←**, **Re Pág** o clic en el tercio izquierdo retroceden; en móvil se desliza.
+- **N** abre las notas de cada diapositiva, con lo que hay que decir en la demostración; **T** pone en marcha la cuenta atrás de 8:00, que se vuelve naranja y suma con «+» si os pasáis; **F** pantalla completa.
+- Guion y tiempos en `datos/exposicion.json` (unos 6 minutos para las diapositivas y 2 para la demostración; una prueba comprueba que cabe).
+- **PDF de emergencia:** `descargas/aljibe-exposicion-emergencia.pdf` (también desde el botón de descarga): vuestras diapositivas originales y, en el lugar de la 6, una página por cada paso de la demostración. Si cambia la web, regeneradlo con el servidor en marcha: `npm run pdf` (necesita Playwright con Chromium y Poppler). El mismo comando actualiza las capturas de `exposicion/demo/`.
 
 ## Pantallas y entregables
 

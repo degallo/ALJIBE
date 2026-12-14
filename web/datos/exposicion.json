@@ -50,18 +50,18 @@
       "nota": "Con trece ediciones de histórico predecimos la siguiente: 7.600 personas, entre 6.900 y 8.300. Y comparamos cuatro fechas: el 20 de febrero gana; el 27 cae en puente y el 6 coincide con carnaval."
     },
     {
-      "id": "demo-decisiones", "tipo": "demo", "pagina": "decisiones.html", "etiqueta": "Convertimos: qué decidir", "segundos": 26,
-      "paso": "Convertimos", "titular": "Cinco decisiones: de 7.100 a 8.200 asistentes",
-      "planos": [{ "foco": ["#resultado", "#kpis"] }],
-      "accion": "decisiones",
-      "nota": "Y lo convertimos en decisiones. Cada interruptor es una medida: la fecha, la campaña, los vasos, el autobús y la ruta de tapas. Al activarlas, todo se recalcula: de 7.100 a 8.200 asistentes, con 3.000 € de inversión y 13,4 € de retorno por cada euro."
+      "id": "demo-radar", "tipo": "demo", "pagina": "entregables/radar.html", "etiqueta": "Radar semanal de asistencia", "segundos": 26,
+      "paso": "Convertimos", "titular": "Radar semanal: vamos un 6 % por delante de 2026",
+      "planos": [{ "foco": ["#t-indice", "#grafico-radar"] }, { "foco": ["#t-comp", "#componentes", "#alertas"], "tras": 9000 }],
+      "trazar": "#grafico-radar svg polyline, #grafico-radar svg path",
+      "nota": "Y lo convertimos en decisiones semana a semana. Cada lunes el ayuntamiento ve si la intención de ir a la fiesta va por delante o por detrás del año pasado: hoy, un 6 % por encima. Y las alertas dicen qué hacer: enviar una nota de prensa en diciembre o reforzar el bus si en la semana −4 el índice no llega a 70."
     },
     {
-      "id": "demo-directo", "tipo": "demo", "pagina": "entregables/conteo.html", "etiqueta": "El día de la fiesta, en directo", "segundos": 22,
-      "paso": "En directo", "titular": "El día de la fiesta, minuto a minuto",
-      "planos": [{ "foco": ["#reproducir", "#contadores", "#grafico-horas"] }],
-      "accion": "reproducir",
-      "nota": "El día de la fiesta el ayuntamiento lo sigue en directo: entradas por hora, personas dentro, vasos que quedan y de dónde viene el público. Aquí reproducimos el día entero en diez segundos."
+      "id": "demo-programacion", "tipo": "demo", "pagina": "entregables/programacion.html", "etiqueta": "A quién contratar", "segundos": 22,
+      "paso": "Programación", "titular": "A quién contratar: el ranking cambia en directo",
+      "planos": [{ "foco": ["#pesos", "#lista-artistas"] }],
+      "accion": "pesos",
+      "nota": "¿A quién contratamos para el concierto? Puntuamos cada artista por afinidad con el público, presencia local y tracción. Ahora subimos la presencia local: el ranking se recalcula en directo y gana la opción D, cante y guitarra de Alhama, con un caché de 900 €."
     },
     {
       "id": "demo-sala", "tipo": "demo", "pagina": "entregables/sala.html", "etiqueta": "Suscripción para salas", "segundos": 18,

@@ -4,8 +4,8 @@
 //
 // La demostración carga las páginas reales de la web en marcos ocultos al abrir
 // la exposición. En cada paso, una «cámara» encuadra la parte que importa,
-// las cifras cuentan desde cero y, si toca, se lanza una acción (reproducir el
-// día de la fiesta o activar las decisiones una a una).
+// las cifras cuentan desde cero y, si toca, se lanza una acción (mover los pesos
+// del ranking de artistas o activar las decisiones una a una).
 //
 //   → Espacio Av Pág: siguiente · ← Re Pág: anterior · Inicio/Fin
 //   N: notas · T: cronómetro de 8 minutos · F: pantalla completa
@@ -218,6 +218,20 @@ function encenderDecisiones(doc) {
   apagadas.forEach((b, k) => despues(1400 + k * 1100, () => b.click()));
 }
 
+// Programación: el deslizador de un criterio sube poco a poco y el ranking se reordena
+function moverPeso(doc, id, hasta) {
+  const r = doc.getElementById('peso-' + id);
+  if (!r) return;
+  const desde = Number(r.value);
+  const pasos = 12;
+  for (let k = 1; k <= pasos; k++) {
+    despues(1600 + k * 260, () => {
+      r.value = String(Math.round(desde + ((hasta - desde) * k) / pasos));
+      r.dispatchEvent(new Event('input', { bubbles: true }));
+    });
+  }
+}
+
 function activarDemo(s, recienCargada = false) {
   const info = demos.get(s);
   if (!info || !info.listo) return;
@@ -238,19 +252,15 @@ function activarDemo(s, recienCargada = false) {
     prepararDecisiones(doc);
     encenderDecisiones(doc);
   }
-  if (d.accion === 'reproducir') {
-    const v = doc.getElementById('velocidad');
-    if (v) { v.value = '60'; v.dispatchEvent(new Event('change')); }
-    despues(1300, () => doc.dispatchEvent(new CustomEvent('aljibe:accion', { detail: 'reproducir' })));
-  }
+  if (d.accion === 'pesos') moverPeso(doc, 'local', 75);
 }
 
 function pararDemo(s) {
   const info = demos.get(s);
   if (!info || !info.listo) return;
   const doc = info.marco.contentDocument;
-  if (info.d.accion === 'reproducir') {
-    const b = doc && doc.getElementById('reiniciar');
+  if (info.d.accion === 'pesos') {
+    const b = doc && doc.getElementById('restablecer');
     if (b) b.click();
   }
 }

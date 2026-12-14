@@ -232,7 +232,7 @@ function moverPeso(doc, id, hasta) {
   const desde = Number(r.value);
   const pasos = 12;
   for (let k = 1; k <= pasos; k++) {
-    despues(1600 + k * 260, () => {
+    despues(2400 + k * 260, () => {
       r.value = String(Math.round(desde + ((hasta - desde) * k) / pasos));
       r.dispatchEvent(new Event('input', { bubbles: true }));
     });

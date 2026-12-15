@@ -128,10 +128,11 @@ test('exposición: las diapositivas del equipo y 2 minutos de demostración en 8
   assert.equal(expo.duracionSegundos, 480, '8 minutos');
   const segundos = (lista) => lista.reduce((t, x) => t + x.segundos, 0);
   assert.ok(segundos(d) <= expo.duracionSegundos, 'el guion cabe en 8 minutos');
-  // Las once diapositivas del equipo, con la 6 sustituida por la demostración
+  // Las diapositivas del equipo (sin el índice), con la 6 sustituida por la demostración
   const visibles = d.filter((x) => x.tipo !== 'demo');
-  assert.equal(visibles.length, 11);
-  assert.equal(visibles[5].tipo, 'demo-portada');
+  assert.equal(visibles.length, 10);
+  assert.equal(visibles[4].tipo, 'demo-portada');
+  assert.ok(!d.some((x) => x.id === 'indice'), 'sin índice');
   const demo = d.filter((x) => x.tipo.startsWith('demo'));
   assert.ok(segundos(demo) <= 120, 'la demostración dura como mucho 2 minutos');
   // Cada imagen existe y tiene su texto para quien no la ve

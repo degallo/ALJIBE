@@ -80,13 +80,17 @@ const demoPdf = join(tmp, 'demo.pdf');
 await hoja.pdf({ path: demoPdf, width: '1920px', height: '1080px', printBackground: true });
 await navegador.close();
 
-// 3. Diapositivas 1–5 del equipo, la demostración y diapositivas 7–11
+// 3. Las diapositivas del equipo que usa la exposición, con la demostración en el lugar de la 6
 execFileSync('pdfseparate', [original, join(tmp, 'p-%d.pdf')]);
 const demoPaginas = join(tmp, 'demo-%d.pdf');
 execFileSync('pdfseparate', [demoPdf, demoPaginas]);
-const partes = [1, 2, 3, 4, 5].map((n) => join(tmp, `p-${n}.pdf`))
+// Cada diapositiva de imagen sale de su página del PDF original (exposicion/d03.webp → página 3)
+const original_ = (d) => join(tmp, `p-${Number(d.imagen.match(/d(\d+)\./)[1])}.pdf`);
+const demoPrimera = expo.diapositivas.findIndex((d) => d.tipo.startsWith('demo'));
+const imagenes = expo.diapositivas.filter((d) => d.tipo === 'imagen');
+const partes = imagenes.filter((d) => expo.diapositivas.indexOf(d) < demoPrimera).map(original_)
   .concat(capturas.map((_, k) => join(tmp, `demo-${k + 1}.pdf`)))
-  .concat([7, 8, 9, 10, 11].map((n) => join(tmp, `p-${n}.pdf`)));
+  .concat(imagenes.filter((d) => expo.diapositivas.indexOf(d) > demoPrimera).map(original_));
 execFileSync('pdfunite', [...partes, salida]);
 rmSync(tmp, { recursive: true, force: true });
 console.log(`PDF de emergencia con ${partes.length} páginas guardado en ${salida}`);

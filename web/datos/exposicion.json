@@ -10,11 +10,6 @@
       "nota": "Saludo y presentación del equipo. Una frase: somos ALJIBE y convertimos los datos de la cultura en decisiones."
     },
     {
-      "id": "indice", "tipo": "imagen", "imagen": "exposicion/d02.webp", "etiqueta": "Índice", "segundos": 15,
-      "texto": "Índice: 1. Problema y propuesta de valor. 2. Mercado y modelo de negocio. 3. Demostración del prototipo web. 4. Ventaja competitiva y estrategia de crecimiento. 5. Equipo y viabilidad financiera. 6. Cierre y propuesta a los inversores.",
-      "nota": "Seis bloques en ocho minutos. No leas la lista: di solo que a mitad veréis el prototipo funcionando."
-    },
-    {
       "id": "problema", "tipo": "imagen", "imagen": "exposicion/d03.webp", "etiqueta": "El problema", "segundos": 45,
       "texto": "1. El problema. Imagina que organizas un festival para miles de personas. ¿Cuántas personas vendrán de verdad? Tienes que decidir cuándo celebrarlo, cuánto presupuesto destinar, qué recursos necesitas y cómo justificar la inversión. Y hacerlo sin saber cuántas personas asistirán. Entradas, redes sociales, encuestas y registros de asistencia generan datos sin parar, pero a muchas organizaciones les faltan recursos para convertirlos en decisiones.",
       "nota": "Haz la pregunta al público: ¿cuántas personas vendrán de verdad? Las cuatro decisiones se toman a ciegas aunque los datos existen."

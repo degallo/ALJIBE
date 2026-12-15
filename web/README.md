@@ -33,7 +33,7 @@ La web está en **https://degallo.github.io/ALJIBE/**. El flujo `.github/workflo
 
 ## Exposición
 
-`presentacion.html` (botón **Exposición** en Inicio y en la barra lateral) es la exposición de 8 minutos: las once diapositivas del equipo (`docs/exposicion/presentacion-aljibe.pdf`, en `exposicion/` como imágenes) y, en el lugar de la 6, **una demostración en directo del prototipo de 2 minutos**. Todo pasa en la misma página, así que no se sale de la pantalla completa.
+`presentacion.html` (botón **Exposición** en Inicio y en la barra lateral) es la exposición de 8 minutos: las diapositivas del equipo (`docs/exposicion/presentacion-aljibe.pdf`, en `exposicion/` como imágenes, sin el índice) y, en el lugar de la 6, **una demostración en directo del prototipo de 2 minutos**. Todo pasa en la misma página, así que no se sale de la pantalla completa.
 
 - **La demostración:** la diapositiva 6 enseña la web real dentro del navegador de vuestro diseño. Con → se recorren cinco pasos sobre la Fiesta del Vino de Alhama: *Recogemos* (memoria de 2026), *Transformamos* (previsión 2027), *Convertimos* (radar semanal: la línea de 2027 se dibuja y va un 6 % por delante de 2026, con sus alertas), *Programación* (sube el peso de la presencia local y el ranking de artistas se reordena en directo) y *Suscripción* (cuadro de mando de una sala). En cada paso una cámara se acerca a lo que importa y las cifras cuentan desde cero.
 - Las páginas de la demostración se cargan en segundo plano al abrir la exposición. Mientras cargan se ve una captura (`exposicion/demo/`), así que nunca queda un hueco vacío.
